@@ -247,6 +247,12 @@
       "url": "https://getsharex.com/",
       "description": "螢幕擷取與錄製",
       "icon": "ShareX.png"
+    },
+    {
+      "name": "PDF24 Creator",
+      "url": "https://tools.pdf24.org/en/creator",
+      "description": "Windows 桌面版・免費離線合併、分割、壓縮 PDF 與 OCR，支援商用",
+      "iconUrl": "https://tools.pdf24.org/static/img/p24/pdf24_16.png?v=69977869"
     }
   ],
   "系統與檔案工具": [
@@ -333,6 +339,18 @@
       "url": "https://www.ventoy.net/en/download.html",
       "description": "多個 ISO 共用開機隨身碟",
       "icon": "Ventoy.png"
+    },
+    {
+      "name": "WizTree",
+      "url": "https://diskanalyzer.com/",
+      "description": "Windows 桌面／免安裝版・視覺化找出佔空間的大檔案，個人免費、商用需授權",
+      "iconUrl": "https://diskanalyzer.com/apple-touch-icon.png"
+    },
+    {
+      "name": "Bulk Rename Utility",
+      "url": "https://www.bulkrenameutility.co.uk/",
+      "description": "Windows 桌面版・批次改名與結果預覽，居家個人免費、商用需授權",
+      "iconUrl": "https://www.bulkrenameutility.co.uk/favicon.ico"
     }
   ],
   "網路診斷": [
@@ -481,6 +499,42 @@
       "url": "https://excalidraw.com/",
       "description": "網頁版・開源手繪風白板，繪製流程圖、線框與草圖",
       "iconUrl": "https://excalidraw.com/apple-touch-icon.png"
+    }
+  ],
+  "效率與快捷操作": [
+    {
+      "name": "AutoHotkey",
+      "url": "https://www.autohotkey.com/",
+      "description": "Windows 桌面版・免費開源，自訂快捷鍵、文字展開與重複操作腳本",
+      "iconUrl": "https://raw.githubusercontent.com/AutoHotkey/AutoHotkey/alpha/source/resources/icon_main.ico"
+    },
+    {
+      "name": "Ditto",
+      "url": "https://ditto-cp.sourceforge.io/",
+      "description": "Windows 桌面版・免費開源剪貼簿管理，搜尋並重用複製紀錄",
+      "iconUrl": "https://raw.githubusercontent.com/sabrogden/Ditto/master/DittoSetup/appx/ditto_44.png"
+    },
+    {
+      "name": "QuickLook",
+      "url": "https://github.com/QL-Win/QuickLook",
+      "description": "Windows 桌面版・免費開源，按空白鍵快速預覽檔案",
+      "iconUrl": "https://quicklookapp.vercel.app/favicon.ico"
+    }
+  ],
+  "學習工具": [
+    {
+      "name": "Anki",
+      "url": "https://apps.ankiweb.net/",
+      "description": "桌面版免費・間隔複習記憶卡與跨裝置同步，官方 iOS App 付費",
+      "iconUrl": "https://apps.ankiweb.net/logo.svg"
+    }
+  ],
+  "無障礙工具": [
+    {
+      "name": "NVDA",
+      "url": "https://www.nvaccess.org/",
+      "description": "Windows 桌面版・免費開源螢幕閱讀器，朗讀介面並支援點字顯示器",
+      "iconUrl": "https://www.nvaccess.org/wp-content/themes/nvaccess2017/img/favicon.png"
     }
   ]
 }
