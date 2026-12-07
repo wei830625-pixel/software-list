@@ -68,6 +68,12 @@
       "name": "Deskin",
       "icon": "Deskin.png",
       "url": "https://deskin.io/zh/download/deskin-personal"
+    },
+    {
+      "name": "Tailscale",
+      "url": "https://tailscale.com/",
+      "description": "桌面／手機版・跨網路連接自己的設備與家用實驗室，提供免費個人方案",
+      "iconUrl": "https://tailscale.com/favicon.png"
     }
   ],
   "開發者工具": [
@@ -115,7 +121,7 @@
     {
       "name": "LINE",
       "icon": "LINE.png",
-      "url": "https://www.linebbn.com/windows"
+      "url": "https://www.line.me/tw/"
     },
     {
       "name": "Discord",
@@ -351,6 +357,12 @@
       "url": "https://www.bulkrenameutility.co.uk/",
       "description": "Windows 桌面版・批次改名與結果預覽，居家個人免費、商用需授權",
       "iconUrl": "https://www.bulkrenameutility.co.uk/favicon.ico"
+    },
+    {
+      "name": "Czkawka",
+      "url": "https://github.com/qarmin/czkawka",
+      "description": "桌面版・免費開源，找出重複檔案、空資料夾與相似圖片",
+      "iconUrl": "https://raw.githubusercontent.com/qarmin/czkawka/master/data/icons/com.github.qarmin.czkawka.svg"
     }
   ],
   "網路診斷": [
@@ -527,6 +539,18 @@
       "url": "https://apps.ankiweb.net/",
       "description": "桌面版免費・間隔複習記憶卡與跨裝置同步，官方 iOS App 付費",
       "iconUrl": "https://apps.ankiweb.net/logo.svg"
+    },
+    {
+      "name": "Zotero",
+      "url": "https://www.zotero.org/",
+      "description": "桌面版／瀏覽器擴充・免費開源文獻收藏、註記與引用，額外雲端檔案空間付費",
+      "iconUrl": "https://www.zotero.org/favicon.ico"
+    },
+    {
+      "name": "Calibre",
+      "url": "https://calibre-ebook.com/",
+      "description": "桌面版・免費開源電子書管理、閱讀與格式轉換",
+      "iconUrl": "https://calibre-ebook.com/favicon.png"
     }
   ],
   "無障礙工具": [
@@ -535,6 +559,20 @@
       "url": "https://www.nvaccess.org/",
       "description": "Windows 桌面版・免費開源螢幕閱讀器，朗讀介面並支援點字顯示器",
       "iconUrl": "https://www.nvaccess.org/wp-content/themes/nvaccess2017/img/favicon.png"
+    }
+  ],
+  "隱私與加密": [
+    {
+      "name": "KeePassXC",
+      "url": "https://keepassxc.org/",
+      "description": "桌面版・免費開源離線密碼庫，支援自動填入與加密資料庫",
+      "iconUrl": "https://keepassxc.org/favicon.ico"
+    },
+    {
+      "name": "Cryptomator",
+      "url": "https://cryptomator.org/",
+      "description": "桌面版免費・將檔案與檔名加密後存入雲端，手機版另有付費功能",
+      "iconUrl": "https://cryptomator.org/favicon.ico"
     }
   ]
 }
