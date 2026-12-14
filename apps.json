@@ -503,6 +503,12 @@
       "url": "https://gchq.github.io/CyberChef/",
       "description": "網頁版・開源資料轉換工具，處理 Base64、雜湊與時間戳",
       "iconUrl": "https://gchq.github.io/CyberChef/assets/aecc661b69309290f600.ico"
+    },
+    {
+      "name": "OpenRefine",
+      "url": "https://openrefine.org/",
+      "description": "本機執行／瀏覽器介面・免費開源，清理表格、統一相近值與轉換資料",
+      "iconUrl": "https://openrefine.org/img/openrefine_logo.svg"
     }
   ],
   "白板與圖表": [
@@ -573,6 +579,34 @@
       "url": "https://cryptomator.org/",
       "description": "桌面版免費・將檔案與檔名加密後存入雲端，手機版另有付費功能",
       "iconUrl": "https://cryptomator.org/favicon.ico"
+    }
+  ],
+  "設計與 3D 創作": [
+    {
+      "name": "Inkscape",
+      "url": "https://inkscape.org/",
+      "description": "桌面版・免費開源向量繪圖，製作 SVG、圖示、Logo 與排版",
+      "iconUrl": "https://media.inkscape.org/static/images/inkscape-favicon.png"
+    },
+    {
+      "name": "Krita",
+      "url": "https://krita.org/en/",
+      "description": "桌面版・官網免費下載的開源繪畫工具，支援筆刷、圖層與逐格動畫",
+      "iconUrl": "https://krita.org/favicon.ico"
+    },
+    {
+      "name": "Blender",
+      "url": "https://www.blender.org/",
+      "description": "桌面版・免費開源 3D 建模、動畫、渲染與影片製作",
+      "iconUrl": "https://download.blender.org/branding/blender_logo_socket.png"
+    }
+  ],
+  "語言與寫作": [
+    {
+      "name": "LanguageTool",
+      "url": "https://languagetool.org/",
+      "description": "網頁版／瀏覽器擴充・英文等多語文法與拼字檢查，提供免費及 Premium 方案",
+      "iconUrl": "https://languagetool.org/images/favicons/apple-touch-icon-57x57.png"
     }
   ]
 }
